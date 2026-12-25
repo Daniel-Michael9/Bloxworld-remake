@@ -1,0 +1,11 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/characterCustomization/textheader.uss?fileID=7433441132597879392&amp;guid=8f64722ee7842f4418ee4c93a3bb7c87&amp;type=3#textheader"/>
+    <ui:VisualElement name="Container" style="flex-grow: 1;">
+        <ui:VisualElement name="charactercards" style="flex-grow: 1;">
+            <ui:Image source="project://database/Assets/Joystick%20Pack/Sprites/Vertical%20Backgrounds/Vertical_Plain.png?fileID=21300000&amp;guid=ab6db91373811284caeba2e9472fa9c2&amp;type=3#Vertical_Plain" scale-mode="ScaleToFit" name="maleIcon" style="width: 520px; align-self: flex-start; translate: 304px 258px; position: absolute; top: -9px; left: -44px; bottom: 582px;"/>
+            <ui:Image name="femaleIcon" source="project://database/Assets/Joystick%20Pack/Sprites/Vertical%20Backgrounds/Vertical_Plain.png?fileID=21300000&amp;guid=ab6db91373811284caeba2e9472fa9c2&amp;type=3#Vertical_Plain" style="align-self: flex-end; translate: -457px -255px; position: absolute; top: 508px; right: -48px; left: auto; bottom: 40px;"/>
+            <ui:Label text="Male" name="male" style="font-size: 60px; -unity-font-style: bold; top: 114px; left: 440px; width: 164px;"/>
+            <ui:Label text="Female&#10;" name="female" style="font-size: 60px; -unity-font-style: bold; top: 30px; left: auto; width: 233px; right: -1191px;"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

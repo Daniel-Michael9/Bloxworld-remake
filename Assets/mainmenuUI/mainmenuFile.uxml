@@ -1,0 +1,8 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/mainmenuUI/buttonstyle.uss?fileID=7433441132597879392&amp;guid=a4d097ae1e9e1dd45b11617a1ddcff5c&amp;type=3#buttonstyle"/>
+    <ui:VisualElement name="Container" style="flex-grow: 1;">
+        <ui:Label text="Main Menu" class="header" style="width: 583px; height: 152px; font-size: 100px; align-self: center; bottom: -27px; -unity-font-style: bold; color: rgb(255, 255, 255); -unity-text-outline-color: rgb(0, 0, 0);"/>
+        <ui:Button text="Start" emoji-fallback-support="false" class="button" style="top: 139px; font-size: 80px; -unity-font-style: bold;"/>
+        <ui:Button text="Customize" class="header" style="width: 485px; height: 152px; font-size: 80px; -unity-font-style: bold; top: 223px; left: 5px; bottom: 0; right: 756px; align-self: center; align-content: center;"/>
+    </ui:VisualElement>
+</ui:UXML>

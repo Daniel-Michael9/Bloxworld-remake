@@ -1,0 +1,10 @@
+:root {
+}
+
+.textheader {
+    align-items: center;
+    align-self: stretch;
+    align-content: flex-start;
+    font-size: 63px;
+    -unity-font-style: bold;
+}
